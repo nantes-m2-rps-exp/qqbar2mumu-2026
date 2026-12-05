@@ -4,7 +4,7 @@ Utilisez votre navigateur préféré pour aller sur https://notebook.cc.in2p3.fr
 
 ![](cc-jupyter-platform-landing-page.webp)
 
-Cliquez sur le bouton orange "Launch My Notebooks Server". Cela devrait vous emmener vers la page d'authentification du CC-IN2P3 :
+Cliquez sur le bouton orange "Sign In". Cela devrait vous emmener vers la page d'authentification du CC-IN2P3 :
 
 ![](cc-authentication-page.webp)
 
@@ -44,4 +44,3 @@ Déconnectez-vous (File->Log Out) et reconnectez-vous. Vous devriez maintenant v
 Enfin, modifiez le mot de passe temporaire qui vous a été fourni pour votre accès au CC-IN2P3, en vous connectant au [portail d'identité](https://id.cc.in2p3.fr) et en cliquant sur "Changement de mot de passe".
 
 ![](cc-portail-identite.webp)
-
