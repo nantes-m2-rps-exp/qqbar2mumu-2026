@@ -8,7 +8,15 @@ Cliquez sur le bouton orange "Sign In". Cela devrait vous emmener vers la page d
 
 ![](cc-authentication-page.webp)
 
-Entrez votre identifiant et votre mot de passe (donnés par vos encadrants à la première séance)
+Entrez votre identifiant et votre mot de passe (donnés par vos encadrants à la première séance).
+
+![](cc-jupyter-hub-page.webp)
+
+Laissez les valeurs par défaut qui vous sont proposées et cliquez sur le bouton orange "Launch".
+
+La page suivant apparaît le temps que votre session soit créee.
+
+![](cc-jupyter-spawn-wait.web)
 
 Vous obtenez alors l'écran principal de la plateforme Jupyter
 
